@@ -72,6 +72,7 @@ const ModalRoot = () => {
             <AttendanceModal
                 isOpen={isModalOpen(MODAL_ID.ATTENDANCE)} onClose={closeModal}
                 students={currentClass?.students} attendanceRecords={currentClass?.attendanceRecords}
+                layout={currentClass?.layout}
                 onSave={updateAttendance}
                 onShowDialog={handleShowDialog}
             />
